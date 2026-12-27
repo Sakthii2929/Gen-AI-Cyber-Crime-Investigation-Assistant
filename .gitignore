@@ -1,0 +1,32 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Uploaded evidence
+backend/uploads/
+
+# Test files
+blank_test.pdf
+ocr_test.pdf
+ocr_test.png
+scanned_test.pdf
+
+# Logs
+*.log
+
+# Node
+node_modules/
+dist/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

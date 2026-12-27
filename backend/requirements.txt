@@ -1,0 +1,11 @@
+Flask
+flask-cors
+python-dotenv
+psycopg2-binary
+Werkzeug
+google-genai
+reportlab
+pypdf
+pytesseract
+PyMuPDF
+Pillow
