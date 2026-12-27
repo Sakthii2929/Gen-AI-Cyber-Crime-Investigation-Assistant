@@ -36,6 +36,40 @@ The system combines digital evidence preprocessing, cybercrime classification an
 | Authentication | Flask-based authentication and role-based access |
 | Version Control | Git and GitHub |
 
+## Application Screenshots
+
+### 1. Login Page
+
+![Login Page](screenshots/login.png)
+
+### 2. Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### 3. Complaint Management
+
+![Complaint Management](screenshots/complaints.png)
+
+### 4. Evidence Analysis
+
+![Evidence Analysis](screenshots/evidence-analysis.png)
+
+### 5. AI Investigation
+
+![AI Investigation](screenshots/ai-investigation.png)
+
+### 6. Investigation History
+
+![Investigation History](screenshots/investigation-history.png)
+
+### 7. Reports
+
+![Reports](screenshots/reports.png)
+
+### 8. Admin Monitoring
+
+![Admin Monitoring](screenshots/admin-monitoring.png)
+
 ## System Modules
 
 1. Authentication and User Management
@@ -84,6 +118,16 @@ Gen-AI-Cyber-Crime-Investigation-Assistant/
 │   │   └── index.css
 │   ├── package.json
 │   └── vite.config.js
+│
+├── screenshots/
+│   ├── login.png
+│   ├── dashboard.png
+│   ├── complaints.png
+│   ├── evidence-analysis.png
+│   ├── ai-investigation.png
+│   ├── investigation-history.png
+│   ├── reports.png
+│   └── admin-monitoring.png
 │
 ├── create_admin.py
 ├── .gitignore
